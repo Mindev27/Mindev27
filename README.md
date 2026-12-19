@@ -15,7 +15,6 @@ B.S. in Data Science at Dongguk University (expected Aug 2027).
 - **[Little Armada](https://www.roblox.com/games/91627549254054)**: Roblox ship tycoon, solo-built, 200K+ visits.
 - **Little Hacker**: sliding puzzle game with a solver that validates every stage. [App Store](https://apps.apple.com/kr/app/id6773040064), [Google Play](https://play.google.com/store/apps/details?id=com.min27.littlehacker)
 - **[bloxloop](https://github.com/Mindev27/bloxloop)**: lets coding agents render and check the Roblox UI and 3D assets they generate.
-- **[DGU-eclass-autoplayer](https://github.com/Mindev27/DGU-eclass-autoplayer)**: Chrome extension that auto-plays Dongguk University e-class lecture videos.
 
 ## Competitive programming
 
